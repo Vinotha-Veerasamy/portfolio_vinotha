@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinotha V · Full Stack Engineer</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome 6 for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- sticky navigation with mobile menu -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo-glow">Vinotha V</div>
+
+        <!-- Mobile menu button -->
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#internship">Internship</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- HOME SECTION -->
+      <section id="home" class="hero">
+        <div class="container hero-content-center">
+          <div class="hero-grid reveal">
+            <div class="hero-image">
+              <div class="photo-ring">
+                <img src="vino_portfolio.jpg" class="profile-photo" />
+              </div>
+            </div>
+            <div class="hero-text">
+              <h1 class="name-hover">Vinotha V</h1>
+              <div class="role-container">
+                <span class="role-static">Software Engineer</span>
+                <span class="role-pipe">|</span>
+                <span class="role-dynamic" id="typing-target"></span>
+              </div>
+              <p class="hero-summary">
+                Final-year Computer Science and Engineering student with strong
+                skills in Web Development, JavaScript, React.js, and SQL.
+                Experienced in building responsive web applications and
+                integrating REST APIs.
+              </p>
+              <div class="home-buttons">
+                <a
+                  href="#https://drive.google.com/file/d/1AptOTF-imYWG-cAJ6fbGjKXOujb9V_RU/view?usp=drivesdk"
+                  id="download-resume"
+                  class="btn-primary"
+                  ><i class=""></i> Resume</a
+                >
+                <a href="#projects" class="btn-secondary"
+                  ><i class="fas fa-code-branch"></i> Explore Projects</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">About Me</h2>
+          <div class="about-card-modern glass reveal">
+            <div class="about-content-wrapper">
+              <p class="about-description">
+                I'm a
+                <span class="about-highlight"
+                  >Computer Science and Engineering student</span
+                >
+                (2022–2026) with a strong foundation in web technologies and
+                software development. My expertise includes
+                <span class="about-highlight"
+                  >JavaScript, React.js, and SQL</span
+                >, and I'm passionate about building responsive, user-centric
+                applications.
+              </p>
+              <p class="about-description">
+                With hands-on experience in integrating REST APIs and developing
+                full-stack solutions, I enjoy solving complex problems through
+                clean, maintainable code. I'm actively seeking opportunities to
+                apply my skills in a professional environment.
+              </p>
+              <div class="about-metadata">
+                <div class="metadata-item">
+                  <span class="metadata-icon"
+                    ><i class="fas fa-graduation-cap"></i
+                  ></span>
+                  <div>
+                    <span class="metadata-label">Education</span>
+                    <span class="metadata-value">B.E CSE · 8.4 CGPA</span>
+                  </div>
+                </div>
+                <div class="metadata-item">
+                  <span class="metadata-icon"
+                    ><i class="fas fa-lightbulb"></i
+                  ></span>
+                  <div>
+                    <span class="metadata-label">Interests</span>
+                    <span class="metadata-value">Full Stack Developer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card glass reveal">
+              <h3><i class="fas fa-code"></i> Programming Languages</h3>
+              <div class="skill-items">
+                <span class="skill-tag">Java</span
+                ><span class="skill-tag">C</span
+                ><span class="skill-tag">C++</span
+                ><span class="skill-tag">Python</span>
+              </div>
+              <div class="progress-bar" data-progress="90"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+              <div class="skill-items">
+                <span class="skill-tag">HTML5</span
+                ><span class="skill-tag">CSS3</span
+                ><span class="skill-tag">JavaScript (ES6+)</span
+                ><span class="skill-tag">React.js</span>
+              </div>
+              <div class="progress-bar" data-progress="88"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3><i class="fas fa-database"></i> Databases</h3>
+              <div class="skill-items">
+                <span class="skill-tag">SQL</span
+                ><span class="skill-tag">MySQL</span
+                ><span class="skill-tag">Firebase</span>
+              </div>
+              <div class="progress-bar" data-progress="80"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+              <div class="skill-items">
+                <span class="skill-tag">VS Code</span
+                ><span class="skill-tag">Figma</span
+                ><span class="skill-tag">Google Colab</span
+                ><span class="skill-tag">Git</span>
+              </div>
+              <div class="progress-bar" data-progress="85"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3><i class="fas fa-robot"></i> Machine Learning</h3>
+              <div class="skill-items">
+                <span class="skill-tag">scikit‑learn</span
+                ><span class="skill-tag">pandas</span
+                ><span class="skill-tag">NumPy</span>
+              </div>
+              <div class="progress-bar" data-progress="70"><span></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION - IMPROVED WITH DETAILED TECH STACKS -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card glass reveal">
+              <div class="project-header">
+                <div class="project-icon"><i class="fas fa-car"></i></div>
+                <div class="project-title">Travel Car Booking</div>
+              </div>
+              <div class="project-tech">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">Material UI</span>
+                <span class="tech-badge">REST API</span>
+              </div>
+              <p class="project-desc">
+                A fully responsive car booking platform with reusable
+                components, mobile-first design, and real-time availability
+                tracking. Features include user authentication, vehicle
+                filtering, and secure payment integration.
+              </p>
+              <div class="project-date">
+                <i class="far fa-calendar-alt"></i> Jan 2026
+              </div>
+            </article>
+
+            <article class="project-card glass reveal">
+              <div class="project-header">
+                <div class="project-icon">
+                  <i class="fas fa-shopping-basket"></i>
+                </div>
+                <div class="project-title">Fresh Green – Grocery App</div>
+              </div>
+              <div class="project-tech">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">REST API</span>
+                <span class="tech-badge">OpenFoodFacts</span>
+                <span class="tech-badge">Context API</span>
+              </div>
+              <p class="project-desc">
+                Dynamic grocery application integrating OpenFoodFacts API for
+                real-time product data. Features include advanced search,
+                nutritional information display, and personalized shopping lists
+                with local storage.
+              </p>
+              <div class="project-date">
+                <i class="far fa-calendar-alt"></i> Feb 2025
+              </div>
+            </article>
+
+            <article class="project-card glass reveal">
+              <div class="project-header">
+                <div class="project-icon">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="project-title">Public Pulse</div>
+              </div>
+              <div class="project-tech">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">Material UI</span>
+                <span class="tech-badge">Firebase</span>
+                <span class="tech-badge">Machine Learning</span>
+              </div>
+              <p class="project-desc">
+                Government service rating platform with ML-powered sentiment
+                analysis on user reviews. Features include authentication,
+                real-time database, interactive dashboards, and predictive
+                analytics for service improvement.
+              </p>
+              <div class="project-date">
+                <i class="far fa-calendar-alt"></i> July 2025
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERNSHIP SECTION -->
+      <section id="internship" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Internship</h2>
+          <div class="timeline-grid">
+            <div class="timeline-card glass reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3><i class=""></i> Java Programming Intern – CodSoft</h3>
+                <ul class="intern-details">
+                  <li>
+                    Developed core Java modules and console-based applications
+                  </li>
+                  <li>Collaborated on debugging and code optimisation tasks</li>
+                  <li>Followed OOP principles and version control (Git)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-card glass reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3><i class=""></i> UI/UX Intern – Cognifyz Technologies</h3>
+                <ul class="intern-details">
+                  <li>
+                    Designed wireframes and high-fidelity prototypes in Figma
+                  </li>
+                  <li>Conducted user research and usability testing</li>
+                  <li>
+                    Collaborated with developers to ensure design consistency
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-card glass reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3>
+                  <i class=""></i> Full Stack Intern – Ideal Formatic Solutions
+                </h3>
+                <ul class="intern-details">
+                  <li>Built responsive frontend components with React.js</li>
+                  <li>Integrated REST APIs and managed state (Context API)</li>
+                  <li>Participated in daily stand-ups and code reviews</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS SECTION -->
+      <section id="achievements" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Achievements</h2>
+          <div class="achievements-grid">
+            <div class="achievement-card glass reveal">
+              <span class="achievement-icon"
+                ><i class="fas fa-trophy"></i
+              ></span>
+              <h3>First Prize – UI/UX Design Competition</h3>
+              <p>
+                Recognised for innovative design thinking and user‑centric
+                prototype (2025).
+              </p>
+            </div>
+            <div class="achievement-card glass reveal">
+              <span class="achievement-icon"
+                ><i class="fas fa-microchip"></i
+              ></span>
+              <h3>Technical symposium participation</h3>
+              <p>
+                Active participant in paper presentations and coding challenges
+                at state‑level events.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Contact</h2>
+          <div class="contact-grid glass">
+            <div class="contact-details">
+              <div class="contact-item reveal">
+                <span class="contact-icon"
+                  ><i class="fas fa-envelope"></i
+                ></span>
+                <a href="mailto:vinothaveerasamy21@gmail.com"
+                  >vinothaveerasamy21@gmail.com</a
+                >
+              </div>
+              <div class="contact-item reveal">
+                <span class="contact-icon"
+                  ><i class="fab fa-linkedin"></i
+                ></span>
+                <a
+                  href="https://www.linkedin.com/in/vinotha-veerasamy-485059296"
+                  target="_blank"
+                  >linkedin.com/in/vinotha-v</a
+                >
+              </div>
+              <div class="contact-item reveal">
+                <span class="contact-icon"><i class="fab fa-github"></i></span>
+                <a href="https://github.com/Vinotha-Veerasamy" target="_blank"
+                  >github.com/Vinotha-Veerasamy</a
+                >
+              </div>
+              <div class="contact-item reveal">
+                <span class="contact-icon"
+                  ><i class="fas fa-map-marker-alt"></i
+                ></span>
+                <span>Kallakurichi,TamilNadu.</span>
+              </div>
+            </div>
+            <div class="contact-form reveal">
+              <form id="contactForm">
+                <div class="form-group">
+                  <input type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <input type="email" placeholder="Email address" required />
+                </div>
+                <div class="form-group">
+                  <textarea
+                    placeholder="Your message"
+                    rows="3"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                  <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo-small">Vinotha V|Full Stack Developer</div>
+          <div class="footer-icons">
+            <a href="mailto:vinothaveerasamy21@gmail.com" aria-label="Email"
+              ><i class="fas fa-envelope"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/vinotha-veerasamy-485059296/"
+              target="_blank"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://github.com/Vinotha-Veerasamy"
+              target="_blank"
+              aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+          </div>
+          <div class="footer-copyright">
+            <span>©</span> 2026 Vinotha V · All Rights Reserved
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- CHATBOT FLOATING BUTTON -->
+    <div class="chatbot-container">
+      <div class="chatbot-button" id="chatbot-toggle">
+        <i class="fas fa-comment-dots"></i>
+      </div>
+      <div class="chatbot-panel" id="chatbot-panel">
+        <div class="chatbot-header">
+          <h3><i class="fas fa-robot"></i> Portfolio Assistant</h3>
+          <button id="chatbot-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+          <div class="message bot-message">
+            Hi! I'm your virtual assistant. Ask me anything about Vinotha's
+            skills, projects, or experience!
+          </div>
+        </div>
+        <div class="chatbot-input">
+          <input
+            type="text"
+            id="chatbot-input"
+            placeholder="Type your question..."
+          />
+          <button id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link to external JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
